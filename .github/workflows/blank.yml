@@ -1,0 +1,11 @@
+app/
+  page.tsx              // landing + modals (όπως το φτιάξαμε)
+  dashboard/page.tsx    // demo charts & transactions
+  docs/getting-started/page.tsx // Shopify guide
+  api/qr/route.ts       // demo QR payload (στατικό)
+components/
+  ui/...(buttons, cards) // ή shadcn
+  charts/...(line, bar)  // με Chart.js
+public/
+  logo.svg
+  favicon.ico
